@@ -1,8 +1,9 @@
 {
-  "version": 15,
+  "version": 273,
   "boardId": "ef5d854d3a19274b",
   "title": "Team Retro",
   "hidden": false,
+  "highlightsHidden": true,
   "columns": [
     {
       "id": "well",
@@ -15,6 +16,11 @@
     {
       "id": "actions",
       "title": "Actions"
+    },
+    {
+      "id": "f97fd7a09eab72b8",
+      "title": "Kudos",
+      "color": "purple"
     }
   ],
   "cards": [
@@ -29,16 +35,6 @@
       "keyHash": "7bb830e4a9ec2d66d3ca4f8e5389b25545371b6425c42cd5943f74479af959fe"
     },
     {
-      "id": "de19f5be5c64bd16",
-      "column": "well",
-      "text": "adsfasdfasf",
-      "votes": [
-        "b91d5b52aa25b419dff81058f65b62b2c2638bd65b30cfd6be93a6c56057d2d6",
-        "3edeb36a03a54f22a691dbcec742ab32fecf495d85644041096318442e770d44"
-      ],
-      "keyHash": "3b3e7d656c13307fb74be0422096ecc65e9108147a0489ac4a6a1500c877d156"
-    },
-    {
       "id": "61900406ac2a5fe0",
       "column": "well",
       "text": "asdasfd",
@@ -48,11 +44,31 @@
       "keyHash": "f4819f7a5c1ce3786133fc033e413b7afe3ce65da0cee42c7594f20fcf3526ee"
     },
     {
-      "id": "6104f5f1890712bf",
+      "id": "de19f5be5c64bd16",
+      "column": "well",
+      "text": "adsfasdfasf",
+      "votes": [
+        "b91d5b52aa25b419dff81058f65b62b2c2638bd65b30cfd6be93a6c56057d2d6",
+        "3edeb36a03a54f22a691dbcec742ab32fecf495d85644041096318442e770d44",
+        "0af97ab1daef5eb511b662ccdcc38da13c4590fafa79de7cb5989369671be885"
+      ],
+      "keyHash": "3b3e7d656c13307fb74be0422096ecc65e9108147a0489ac4a6a1500c877d156"
+    },
+    {
+      "id": "b18fdad40dc0aabf",
       "column": "notwell",
-      "text": "asdfasfdad",
+      "text": "23",
       "votes": [],
-      "keyHash": "cad439e337b47941e3a23d3ab47a8c0aced552b512f2236532804f8fb16c6202"
+      "keyHash": "9a42d22cdb702541c93802540b38a0260f7388a6b81db1ecbecfa576be20b2e2"
+    },
+    {
+      "id": "60978968dc055b02",
+      "column": "notwell",
+      "text": "12",
+      "votes": [
+        "98f6a59801e90687c892e69e3c86a86a26cb8b613e129bcc66ab8b08abd475ee"
+      ],
+      "keyHash": "d0abaaf579787cfdc2e9ce8b86058dd9c3f032eef0d703f2bf1cfd4aea49105f"
     },
     {
       "id": "8b88cfd9edb5037b",
@@ -62,11 +78,27 @@
       "keyHash": "8110d786a2b3308e37ddcf6ca0b385a019984f33457b30128840097b97d4b407"
     },
     {
+      "id": "766c62c0e5ea84b6",
+      "column": "notwell",
+      "text": "34",
+      "votes": [],
+      "keyHash": "b5d91da1bae796ba81175bd369aad184dd3d960ce5b6829270cb33544466b40d"
+    },
+    {
       "id": "d9a7839a2a22f3f9",
       "column": "actions",
       "text": "asdfasfa",
-      "votes": [],
+      "votes": [
+        "ae1a8a5e2750db84d6abd88fc92d57f5fab7bafa011f4a5276e600c1a2ab0729"
+      ],
       "keyHash": "9e7b0678123ac633abe7c881d2c50de2cba1c686a510f48400e9b17de5f9bc40"
+    },
+    {
+      "id": "fdc9577cdff63494",
+      "column": "f97fd7a09eab72b8",
+      "text": "test",
+      "votes": [],
+      "keyHash": "8713cf4db87c65934a0e447349c74d5f86ab85479bd121fbab546b2a8cce1a1d"
     }
   ]
 }
